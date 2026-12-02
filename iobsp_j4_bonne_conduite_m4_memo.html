@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiche mémo — Les infractions et les sanctions</title><style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}
+.enc p,.cols p{margin:6px 0}.enc.ok{background:#F1F7F3;border-left-color:var(--ok)}.enc.ok .t{color:var(--ok)}
+.cols{display:grid;gap:14px;margin:16px 0}.cols.c2{grid-template-columns:1fr 1fr}.cols.c3{grid-template-columns:repeat(3,1fr)}.cols.c4{grid-template-columns:repeat(4,1fr)}.cols.c5,.cols.c6{grid-template-columns:repeat(3,1fr)}
+.cols>div>.enc{margin:0;height:100%}.cols table{margin:0}
+p.src{font-size:12.5px;color:var(--gris-moyen);line-height:1.5}
+td,th{vertical-align:top}
+@media(max-width:760px){.cols.c2,.cols.c3,.cols.c4,.cols.c5,.cols.c6{grid-template-columns:1fr}}
+table.frise{table-layout:fixed;font-size:13px}.enc h3{margin:2px 0 8px;font-family:Georgia,serif;color:var(--prune-fonce);font-size:16px}
+.cols>div>.enc{margin:0}
+</style></head><body>
+<header class="bandeau"><div class="wrap"><div class="chapitre">IOBSP NIVEAU 2 · BLOC 2 · JOURNÉE 4 — MODULE 4</div><h1>Les infractions et les sanctions</h1><p class="sous">Fiche mémo détaillée — quatre régimes, quatre autorités, un cumul possible</p></div></header>
+<main class="wrap"><a class="dl" href="J4_M4_Fiche_memo.pdf" download>⬇ Télécharger la fiche mémo (PDF)</a>
+<h2>1 · Quatre colonnes qui se cumulent</h2>
+<div class="cols c4"><div><div class="enc"><h3>Civil</h3><p><b>Le juge</b></p><p>Prive le professionnel d&#x27;un droit, au profit du client.<br><b>Déchéance du droit aux intérêts</b></p></div></div><div><div class="enc"><h3>Administratif</h3><p><b>La DGCCRF</b></p><p>Punit un manquement à une règle de marché.<br><b>Amende administrative</b></p></div></div><div><div class="enc"><h3>Pénal</h3><p><b>Le tribunal</b></p><p>Réprime une infraction.<br><b>Emprisonnement et amende</b></p></div></div><div><div class="enc"><h3>Disciplinaire</h3><p><b>ACPR — commission des sanctions</b></p><p>Sanctionne dans l&#x27;exercice de la profession.<br><b>Jusqu&#x27;à la radiation</b></p></div></div></div>
+<div class="enc"><span class="t">LE POINT DÉCISIF</span><p><b>Ces quatre régimes ne s&#x27;excluent pas: ils se cumulent.</b> Un même dossier mal conduit peut entraîner une déchéance du droit aux intérêts, une amende administrative, une condamnation pénale <b>et</b> une radiation du registre — devant quatre autorités différentes, selon quatre procédures distinctes.</p></div>
+<h2>2 · Le régime civil — la déchéance du droit aux intérêts</h2>
+<p class="src"><i>Code de la consommation, livre III, titre IV « Sanctions».</i></p>
+<table><thead><tr><th><b>Mécanisme</b></th><th><b>Effet</b></th></tr></thead><tbody><tr><td><b>Étendue</b></td><td>Le prêteur est déchu du droit aux intérêts <b>en totalité ou dans la proportion fixée par le juge</b></td></tr><tr><td><b>Situation de l&#x27;emprunteur</b></td><td>Il n&#x27;est tenu qu&#x27;au <b>seul remboursement du capital</b>, suivant l&#x27;échéancier prévu</td></tr><tr><td><b>Intérêts déjà versés</b></td><td><b>Restitués</b> par le prêteur ou <b>imputés sur le capital restant dû</b>, et productifs d&#x27;intérêts au <b>taux légal</b> à compter du jour de leur versement</td></tr><tr><td><b>Manquements concernés</b></td><td>Défaut d&#x27;information précontractuelle · absence d&#x27;explications adéquates · défaut de vérification de la solvabilité · absence de consultation du fichier · irrégularités de l&#x27;offre ou du contrat</td></tr><tr><td><b>Ordre de grandeur</b></td><td>Sur 10 000 € à 7% sur 5 ans: environ <b>1 880 €</b> d&#x27;intérêts qui disparaissent</td></tr></tbody></table>
+<div class="enc"><span class="t">LA LOGIQUE PROBATOIRE — DÉJÀ RENCONTRÉE</span><p>Les décisions ne reprochent pas au prêteur de <b>n&#x27;avoir rien fait</b>: elles constatent qu&#x27;il <b>« ne justifie pas»</b> l&#x27;avoir fait. <b>Ce qui n&#x27;est pas tracé n&#x27;a pas eu lieu.</b></p></div>
+<h2>3 · Le régime administratif — les amendes</h2>
+<table><thead><tr><th><b>Point</b></th><th><b>Portée</b></th></tr></thead><tbody><tr><td><b>Autorité</b></td><td>L&#x27;autorité administrative chargée de la concurrence et de la consommation — la <b>DGCCRF</b>. <b>Pas de tribunal</b>: une décision administrative, précédée d&#x27;une procédure contradictoire et susceptible de recours</td></tr><tr><td><b>Montants</b></td><td>Variables selon le manquement, et selon que l&#x27;auteur est une <b>personne physique ou morale</b></td></tr><tr><td><b>Exemple d&#x27;ordre de grandeur</b></td><td>Manquement à l&#x27;obligation d&#x27;informations générales sur les contrats de crédit à la consommation: <b>1 500 €</b> (personne physique) · <b>7 500 €</b> (personne morale)</td></tr></tbody></table>
+<div class="enc ci"><span class="t">NOUVEAUTÉ AU 20 NOVEMBRE 2026 — ARTICLE L. 340-1</span><p>Le <b>maximum</b> de l&#x27;amende administrative encourue est <b>DOUBLÉ</b> en cas de <b>réitération du manquement dans un délai de deux ans</b> à compter de la date à laquelle la première décision de sanction est devenue définitive.<br><b>Le couple à retenir: réitération dans les deux ans → doublement du maximum.</b></p></div>
+<h2>4 · Le régime pénal — deux délits du statut</h2>
+<table><thead><tr><th><b>Article</b></th><th><b>Infraction</b></th><th><b>Peine et champ</b></th></tr></thead><tbody><tr><td><b>L. 546-4</b> <b>C. mon. fin.</b></td><td>Méconnaissance de l&#x27;obligation d&#x27; <b>immatriculation</b> au registre unique</td><td><b>2 ans d&#x27;emprisonnement et 6 000 € d&#x27;amende.</b> Vise les personnes <b>physiques ET</b> <b>morales</b></td></tr><tr><td><b>L. 571-15</b> <b>C. mon. fin.</b></td><td>Méconnaissance des <b>conditions d&#x27;exercice</b> de l&#x27;article L. 519-2</td><td><b>2 ans d&#x27;emprisonnement et 30 000 € d&#x27;amende.</b> Le texte ne vise que la <b>personne</b> <b>physique</b></td></tr></tbody></table>
+<div class="enc"><span class="t">DEUX REMARQUES</span><p><b>La particularité de L. 571-15:</b> une société qui méconnaîtrait l&#x27;obligation de l&#x27;article L. 519-2 n&#x27;entrerait pas dans les prévisions de ce texte. Ce n&#x27;est pas une échappatoire — l&#x27;article L. 546-4 vise expressément les personnes morales — mais c&#x27;est une distinction à connaître.<br><b>Ce qui frappe réellement un professionnel:</b> l&#x27;emprisonnement ferme est rare en droit pénal des affaires. Ce qui compte, c&#x27;est l&#x27; <b>amende</b>, l&#x27;inscription au <b>casier</b>, et surtout la <b>perte du droit d&#x27;exercer</b>.</p></div>
+<h2>5 · Le régime disciplinaire — l&#x27;ACPR</h2>
+<div class="enc"><span class="t">LE PIÈGE DE TEXTE — À NE JAMAIS MANQUER</span><p>L&#x27;article <b>L. 612-39</b> vise les personnes soumises au contrôle de l&#x27;ACPR au sens du <b>I</b> de l&#x27;article L. 612-2: les <b>ÉTABLISSEMENTS</b>.<br>Pour les <b>INTERMÉDIAIRES</b>, dont les IOBSP, l&#x27;article applicable est <b>L. 612-41</b>. Citer le mauvais texte coûte la question.</p></div>
+<table><thead><tr><th><b>Sanction — art. L. 612-41</b></th><th><b>Portée</b></th></tr></thead><tbody><tr><td><b>Avertissement</b></td><td>Premier degré</td></tr><tr><td><b>Blâme</b></td><td>Second degré</td></tr><tr><td><b>Interdiction d&#x27;effectuer certaines opérations d&#x27;intermédiation</b></td><td>Et toutes autres limitations dans l&#x27;exercice de l&#x27;activité</td></tr><tr><td><b>Suspension temporaire de dirigeants</b></td><td>Durée n&#x27;excédant pas <b>dix ans</b></td></tr><tr><td><b>Démission d&#x27;office de dirigeants</b></td><td></td></tr><tr><td><b>Radiation du registre</b></td><td>Aucune durée fixée par le texte: c&#x27;est la fin de l&#x27;activité</td></tr><tr><td><b>Interdiction de pratiquer l&#x27;intermédiation</b></td><td>Durée n&#x27;excédant pas dix ans</td></tr><tr><td><b>Sanction pécuniaire</b></td><td>Jusqu&#x27;à <b>100 M€</b>, <b>à la place ou en sus</b> des sanctions disciplinaires</td></tr></tbody></table>
+<div class="enc"><span class="t">MESUREZ CE QUE CONTIENT CETTE LISTE</span><p><b>La radiation du registre n&#x27;est pas une amende à payer: c&#x27;est la fin de l&#x27;activité.</b><br>Et les décisions de la commission des sanctions sont <b>publiées</b>: <b>la publicité fait partie de la sanction</b>.</p></div>
+<h2>6 · Ce que change la réforme du 20 novembre 2026</h2>
+<table><thead><tr><th><b>Point</b></th><th><b>Effet</b></th></tr></thead><tbody><tr><td><b>Réitération</b></td><td><b>Doublement</b> du maximum de l&#x27;amende administrative en cas de réitération dans les <b>deux ans</b> (art. L. 340-1 nouveau)</td></tr><tr><td><b>Extension mécanique du champ</b></td><td>Toutes les opérations qui entrent dans le régime — <b>paiement fractionné, mini-crédits, découverts, LOA</b> — entrent aussi dans le champ des <b>sanctions</b></td></tr><tr><td><b>Nouveaux manquements</b></td><td>Issus des nouvelles obligations: information sur le <b>traitement automatisé</b> · <b>rappel du droit de rétractation</b> entre J+1 et J+7 · <b>service de conseil</b> lorsqu&#x27;il est fourni ou annoncé</td></tr></tbody></table>
+<div class="enc"><p><b>CE QUI TOMBE À L&#x27;EXAMEN</b></p><p>• <b>Quatre régimes</b>, quatre autorités, et un <b>cumul</b> possible.<br>• Déchéance: <b>en totalité ou dans la proportion fixée par le juge</b> · l&#x27;emprunteur n&#x27;est tenu qu&#x27;au <b>capital</b> · intérêts perçus restitués ou imputés, avec intérêt au <b>taux légal</b>.<br>• <b>L. 340-1</b> au 20/11/2026: doublement du maximum en cas de <b>réitération dans les deux ans</b>.<br>• <b>L. 546-4</b>: défaut d&#x27;immatriculation, <b>2 ans et 6 000 €</b>, personnes physiques <b>et morales</b>.<br>• <b>L. 571-15</b>: conditions de l&#x27;article L. 519-2, <b>2 ans et 30 000 €</b>, <b>personne physique seulement</b>.<br>• Sanctions disciplinaires des intermédiaires: <b>L. 612-41</b>, et non L. 612-39.<br>• <b>Dix ans</b> au plus: interdiction d&#x27;opérations, suspension de dirigeants, interdiction de pratiquer. La radiation n&#x27;a pas de durée.<br>• Les décisions de la commission des sanctions sont <b>publiées</b>.</p></div>
+<p class="src"><b>Sources vérifiées au 01/12/2026 (Légifrance).</b> <i>Code de la consommation, livre III, titre IV « Sanctions»: art. L. 340-1 (créé par l&#x27;ordonnance n° 2025-880 du 3 septembre 2025,</i> <i>applicable au 20 novembre 2026) et L. 341-1 et suivants · code monétaire et financier, art. L. 353-1, L. 519-6, L. 546-4, L. 571-15, L. 612-2, L. 612-39 et L. 612-41 (rédaction issue de</i> <i>l&#x27;ordonnance n° 2026-255, en vigueur au 10 avril 2026) · arrêté du 18 juillet 2022, annexe A. La particularité de l&#x27;article L. 571-15 quant au prévenu personne physique est relevée par la</i> <i>doctrine, citée à titre d&#x27;analyse.</i> <b>Réserves levées:</b> <i>la sanction pécuniaire de l&#x27;article L. 612-41 est d&#x27;au plus cent millions d&#x27;euros; la sanction pénale de l&#x27;article L. 519-6 (module 2) est</i> <i>celle de l&#x27;article L. 353-1, auquel il renvoie — six mois d&#x27;emprisonnement et 7 500 € d&#x27;amende. Le texte de l&#x27;article L. 612-41 ne fixe aucune durée à la radiation du registre. L&#x27;article L.</i> <i>571-16 n&#x27;a pas pu être lu intégralement et n&#x27;est pas exploité.</i></p>
+</main>
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</body></html>
